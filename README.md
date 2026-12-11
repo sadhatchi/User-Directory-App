@@ -32,3 +32,14 @@ https://jsonplaceholder.typicode.com/users
 - index.html – Page structure
 - style.css – Styling and responsive layout
 - app.js – API fetching and functionality
+
+## Screenshots
+
+### User Directory
+![User Directory](screenshots/01-users.png)
+
+### Search Feature
+![Search Feature](screenshots/02-search-cle.png)
+
+### Sorting Feature
+![Sorting Feature](screenshots/06-sorting-feature.png)
